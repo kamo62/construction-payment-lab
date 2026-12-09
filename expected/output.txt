@@ -1,0 +1,5 @@
+Procore requisition 501 (under_review).
+Gross work this period: R80000.00
+Retained this period: R5000.00
+Payable before tax: R75000.00
+Pending variation: VAR-SYN-01 R12000.00 (visible; excluded from this requisition).
